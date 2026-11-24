@@ -1,0 +1,5 @@
+{
+  "name": "md-color",
+  "version": "0.1.0",
+  "description": "Prototype: color **bold** and `inline code` in assistant replies on the terminal (Catppuccin Mocha pink/green)"
+}
