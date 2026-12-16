@@ -27,7 +27,7 @@ Claude Code 终端插件：把回复里的 **加粗** 画成粉色，把 `行内
 把本仓库克隆到本地：
 
 ```powershell
-git clone https://cnb.woa.com/letichen/md-color.git
+git clone https://github.com/LetitiaChan/md-color.git
 ```
 
 然后通过环境变量 `CLAUDE_CODE_PLUGIN_DIRS` 加载，可以写进 `~/.claude/settings.json` 的 `env`：
