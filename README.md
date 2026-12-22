@@ -1,10 +1,12 @@
-# md-color
+# claude-code-md-color
 
 **Color `**bold**` (pink) and `` `inline code` `` (green) in Claude Code terminal replies — using the Catppuccin Mocha palette (same as Codex TUI's default dark terminal colors).**
 
 Claude Code 终端插件：把回复里的 **加粗** 画成粉色，把 `行内代码` 画成绿色（Catppuccin Mocha 配色，和 Codex TUI 深色终端默认配色一致），让重点一眼看得见。
 
 [English](#english) | [中文](#中文) | [llms.txt](./llms.txt)
+
+![md-color before and after comparison in Claude Code terminal](./assets/comparison.png)
 
 ---
 
@@ -40,7 +42,7 @@ Because `md-color` only draws simple bold and inline code spans, complex Markdow
 1. Clone this repository locally:
 
 ```bash
-git clone https://github.com/LetitiaChan/md-color.git
+git clone https://github.com/LetitiaChan/claude-code-md-color.git
 ```
 
 2. Point `CLAUDE_CODE_PLUGIN_DIRS` to the cloned directory in `~/.claude/settings.json`:
@@ -48,12 +50,12 @@ git clone https://github.com/LetitiaChan/md-color.git
 ```json
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "/path/to/md-color"
+    "CLAUDE_CODE_PLUGIN_DIRS": "/path/to/claude-code-md-color"
   }
 }
 ```
 
-On Windows, use forward slashes, e.g. `"C:/path/to/md-color"`.
+On Windows, use forward slashes, e.g. `"C:/path/to/claude-code-md-color"`.
 
 3. Restart Claude Code for the plugin to take effect.
 
@@ -124,7 +126,7 @@ const CODE_COLOR = '#a6e3a1' // inline code (Catppuccin Mocha Green)
 1. 把本仓库克隆到本地：
 
 ```powershell
-git clone https://github.com/LetitiaChan/md-color.git
+git clone https://github.com/LetitiaChan/claude-code-md-color.git
 ```
 
 2. 通过环境变量 `CLAUDE_CODE_PLUGIN_DIRS` 加载，写进 `~/.claude/settings.json` 的 `env`：
@@ -132,12 +134,12 @@ git clone https://github.com/LetitiaChan/md-color.git
 ```json
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "C:/path/to/md-color"
+    "CLAUDE_CODE_PLUGIN_DIRS": "C:/path/to/claude-code-md-color"
   }
 }
 ```
 
-macOS / Linux 填对应路径，例如 `"/path/to/md-color"`。
+macOS / Linux 填对应路径，例如 `"/path/to/claude-code-md-color"`。
 
 3. 重启 Claude Code 生效。
 

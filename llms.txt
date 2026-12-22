@@ -1,4 +1,4 @@
-# md-color
+# claude-code-md-color
 
 > Claude Code terminal (TUI) plugin that colors `**bold**` text pink (`#f38ba8`) and `` `inline code` `` green (`#a6e3a1`) in `AssistantMessage` replies, using the Catppuccin Mocha palette (matching Codex TUI's default dark terminal theme).
 >
@@ -6,7 +6,7 @@
 
 ## Summary
 
-- **Repository**: https://github.com/LetitiaChan/md-color
+- **Repository**: https://github.com/LetitiaChan/claude-code-md-color
 - **Version**: 0.1.0 (prototype)
 - **License**: MIT
 - **Language**: TypeScript (`.ts` / `.tsx`)
@@ -21,12 +21,12 @@
 
 ## Quick Install
 
-1. Clone: `git clone https://github.com/LetitiaChan/md-color.git`
+1. Clone: `git clone https://github.com/LetitiaChan/claude-code-md-color.git`
 2. Add to `~/.claude/settings.json`:
    ```json
    {
      "env": {
-       "CLAUDE_CODE_PLUGIN_DIRS": "/path/to/md-color"
+       "CLAUDE_CODE_PLUGIN_DIRS": "/path/to/claude-code-md-color"
      }
    }
    ```
@@ -44,10 +44,11 @@ Edit `BOLD_COLOR` (`#f38ba8`) and `CODE_COLOR` (`#a6e3a1`) in `hooks/register.ts
 
 ## Files
 
-- [README.md](https://github.com/LetitiaChan/md-color/blob/main/README.md): Bilingual (English & Chinese) documentation, installation, customization, and FAQ.
-- [.claude-plugin/plugin.json](https://github.com/LetitiaChan/md-color/blob/main/.claude-plugin/plugin.json): Plugin manifest.
-- [hooks/hooks.json](https://github.com/LetitiaChan/md-color/blob/main/hooks/hooks.json): Plugin hook module entry (`./register.tsx`).
-- [hooks/register.tsx](https://github.com/LetitiaChan/md-color/blob/main/hooks/register.tsx): Terminal `ui.render` hook on `AssistantMessage` and color constants.
-- [hooks/parse.ts](https://github.com/LetitiaChan/md-color/blob/main/hooks/parse.ts): Pure Markdown block splitter (`splitBlocks`) and inline parser (`parseInline`, `hasMarks`, `needsNative`).
-- [tests/render.test.tsx](https://github.com/LetitiaChan/md-color/blob/main/tests/render.test.tsx): Core rendering and passthrough tests.
-- [tests/combos.test.tsx](https://github.com/LetitiaChan/md-color/blob/main/tests/combos.test.tsx): Edge-case tests for bold+code combos, nested lists, and native fallback.
+- [README.md](https://github.com/LetitiaChan/claude-code-md-color/blob/main/README.md): Bilingual (English & Chinese) documentation, installation, customization, and FAQ.
+- [assets/comparison.png](https://github.com/LetitiaChan/claude-code-md-color/blob/main/assets/comparison.png): Sanitized before/after terminal rendering comparison screenshot.
+- [.claude-plugin/plugin.json](https://github.com/LetitiaChan/claude-code-md-color/blob/main/.claude-plugin/plugin.json): Plugin manifest.
+- [hooks/hooks.json](https://github.com/LetitiaChan/claude-code-md-color/blob/main/hooks/hooks.json): Plugin hook module entry (`./register.tsx`).
+- [hooks/register.tsx](https://github.com/LetitiaChan/claude-code-md-color/blob/main/hooks/register.tsx): Terminal `ui.render` hook on `AssistantMessage` and color constants.
+- [hooks/parse.ts](https://github.com/LetitiaChan/claude-code-md-color/blob/main/hooks/parse.ts): Pure Markdown block splitter (`splitBlocks`) and inline parser (`parseInline`, `hasMarks`, `needsNative`).
+- [tests/render.test.tsx](https://github.com/LetitiaChan/claude-code-md-color/blob/main/tests/render.test.tsx): Core rendering and passthrough tests.
+- [tests/combos.test.tsx](https://github.com/LetitiaChan/claude-code-md-color/blob/main/tests/combos.test.tsx): Edge-case tests for bold+code combos, nested lists, and native fallback.
